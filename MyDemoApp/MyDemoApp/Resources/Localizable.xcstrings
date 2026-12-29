@@ -1,0 +1,358 @@
+{
+ "sourceLanguage": "en",
+ "version": "1.0",
+ "strings": {
+  "app.name": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Apple Bank"
+     }
+    }
+   }
+  },
+  "login.username": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Username"
+     }
+    }
+   }
+  },
+  "login.password": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Password"
+     }
+    }
+   }
+  },
+  "login.button": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Login"
+     }
+    }
+   }
+  },
+  "error.username": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Please enter your username."
+     }
+    }
+   }
+  },
+  "error.password": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Please enter your password."
+     }
+    }
+   }
+  },
+  "error.credentials": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Incorrect username or password."
+     }
+    }
+   }
+  },
+  "error.load": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "We couldn't load your details. Please check your connection and try again."
+     }
+    }
+   }
+  },
+  "error.refresh": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Refresh failed. Showing the last loaded details."
+     }
+    }
+   }
+  },
+  "tab.home": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Home"
+     }
+    }
+   }
+  },
+  "tab.payments": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Payments"
+     }
+    }
+   }
+  },
+  "tab.cards": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Cards"
+     }
+    }
+   }
+  },
+  "tab.profile": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Profile"
+     }
+    }
+   }
+  },
+  "home.welcome": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Welcome, %@"
+     }
+    }
+   }
+  },
+  "home.accounts": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Accounts"
+     }
+    }
+   }
+  },
+  "account.current": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Current Account"
+     }
+    }
+   }
+  },
+  "account.savings": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Savings Account"
+     }
+    }
+   }
+  },
+  "account.credit": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Credit Card"
+     }
+    }
+   }
+  },
+  "balance.show": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Show"
+     }
+    }
+   }
+  },
+  "balance.showHint": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Shows the balance"
+     }
+    }
+   }
+  },
+  "balance.hideHint": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Hides the balance"
+     }
+    }
+   }
+  },
+  "profile.name": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Name"
+     }
+    }
+   }
+  },
+  "profile.email": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Email"
+     }
+    }
+   }
+  },
+  "common.loading": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Loading..."
+     }
+    }
+   }
+  },
+  "common.retry": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Retry"
+     }
+    }
+   }
+  },
+  "common.logout": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Logout"
+     }
+    }
+   }
+  },
+  "common.comingSoon": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Coming soon"
+     }
+    }
+   }
+  },
+  "login.forgot": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Forgot password?"
+     }
+    }
+   }
+  },
+  "login.forgotMessage": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Coming soon!"
+     }
+    }
+   }
+  },
+  "common.ok": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "OK"
+     }
+    }
+   }
+  },
+  "password.show": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Show password"
+     }
+    }
+   }
+  },
+  "password.hide": {
+   "extractionState": "manual",
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Hide password"
+     }
+    }
+   }
+  }
+ }
+}

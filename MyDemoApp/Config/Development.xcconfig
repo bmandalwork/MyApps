@@ -1,0 +1,14 @@
+//
+//  Development.xcconfig
+//  MyDemoApp
+//
+//  Created by Binod Mandal on 29/12/26.
+//
+
+// Configuration settings file format documentation can be found at:
+// https://developer.apple.com/documentation/xcode/adding-a-build-configuration-file-to-your-project
+
+APP_ENVIRONMENT = development
+API_BASE_URL = https:/$()/jsonplaceholder.typicode.com
+MOCK_USERNAME = testuser
+MOCK_PASSWORD = Password123
